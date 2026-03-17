@@ -1,0 +1,7 @@
+# 忽略中間 raster
+outputs/temp_*.tif
+data/*.tif
+
+# Python cache
+__pycache__/
+*.pyc
